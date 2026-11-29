@@ -1,0 +1,9 @@
+{
+  "name": "agent-receipts",
+  "version": "1.0.0",
+  "description": "Every agent answer ships its evidence - or admits it has none.",
+  "main": "demo.js",
+  "scripts": { "start": "node demo.js" },
+  "license": "MIT",
+  "dependencies": { "express": "^4.19.0" }
+}
