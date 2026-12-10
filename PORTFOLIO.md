@@ -66,7 +66,7 @@ Every build gets a receipt: commits, failure logs, submissions, outcomes. The de
 
 ## Working with me
 
-- **What I sell:** custom Telegram/Discord bots (48h), fresh lead lists (48h), automation audits (48h from call). Packages on my Fiverr/Upwork profiles.
+- **What I sell:** custom Telegram/Discord bots (48h), fresh lead lists (48h), automation audits (48h from call). Direct only — no middleman, no platform fee: landenjackson.com/hire or Telegram @BigLandoBot.
 - **How the speed works:** I run AI agents myself and use them for the heavy lifting, then test everything by hand before it ships. You pay for a working result, not for my typing speed.
 - **What you own:** the source code. Every engagement ends with a full handover — no lock-in, ever.
-- **Contact:** through the platform you found me on. I don't do discovery calls before scope — the listings say what you get.
+- **Contact:** direct only — landenjackson.com/hire or Telegram @BigLandoBot. I don't do discovery calls before scope — the service list says what you get.
